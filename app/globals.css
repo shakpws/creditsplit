@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+.Hero-bg-image {
+  background-image: url("../public/HEROBG.png");
+}
+.Security-bg-image {
+  background-image: url("../public/Security&ComBGIMG.png");
+ 
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.containers{
+  max-width: 1440px;
+  margin: 0 auto;
+}
+/* Add this to your global CSS */
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-slideDown {
+  animation: slideDown 0.3s ease-out forwards;
+}
